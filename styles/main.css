@@ -52,25 +52,37 @@ h3 {
     font-size: 105%;
 }
 
-/* Format the header section */
+/* Format the header */
 header {
+    display: flow-root;
+    border-bottom: 2px solid var(--accent-color);
+
+    /* Add a gradient to the header background */
+    background-image: linear-gradient(
+        30deg,
+        #f6bb73 0%,
+        white 30%,
+        white 65%,
+        #f6bb73 100%
+    );
 
     /* Town Hall name */
     h2 {
         font-size: 170%;
-        text-indent: 30px;
+        padding-bottom: 0;
     }
 
     /* Anniversary message */
     h3 {
         font-size: 130%;
         font-style: italic;
-        text-indent: 30px;
+        padding-bottom: 1em;
     }
 
-    /* Position the logo on the left */
+    /* Position the Town Hall logo */
     img {
         float: left;
+        margin: .75em 1em;
     }
 }
 
