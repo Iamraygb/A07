@@ -1,13 +1,33 @@
+/* Remove the browser's default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Default spacing for headings, paragraphs and lists */
+h1, h2, h3, p, ul {
+    padding: .5em 0;
+}
+
+/* Indent the ticket list */
+ul {
+    margin-left: 2em;
+}
+
 /* Main color used throughout the website */
 :root {
     --accent-color: #800000;
 }
 
-/* Default font for the website */
+/* Default font and page layout */
 body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 100%;
-}
+    width: 80%;
+    margin: auto;
+    border: 2px solid var(--accent-color);
+}   
 
 /* Change link color and style when hovered over or focused */
 a:hover, a:focus {
