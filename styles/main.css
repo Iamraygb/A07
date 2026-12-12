@@ -86,19 +86,38 @@ header {
     }
 }
 
-/* Keep the main content below the logo */
+/* Format the main content */
 main {
     clear: left;
+    padding: 0 1em 1em;
+
+    /* Add a rounded border around the guest speakers heading */
+    h1 {
+        border: 2px solid var(--accent-color);
+        border-radius: 10px;
+        padding-inline: .5em;
+    }
+
+    /* Indent and italicize the member's quote */
+    blockquote {
+        font-style: italic;
+        padding: 0 1em;
+    }
+
+    /* Add rounded double borders to speaker pictures */
+    img {
+        border: 4px double var(--accent-color);
+        border-radius: 10px;
+    }
 }
 
-/* Center the copyright information */
+/* Format the copyright footer */
 footer {
-    p {
-        text-align: center;
-    }
-}   
+    background-color: var(--accent-color);
 
-/* Make the anniversary number larger */
-.large {
-    font-size: 125%;
+    p {
+        color: white;
+        text-align: center;
+        padding: 1em 0;
+    }
 }
